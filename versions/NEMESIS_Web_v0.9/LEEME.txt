@@ -1,0 +1,25 @@
+NÉMESIS v0.9 ALPHA — Progression & Community
+Instala en carpeta independiente. Cierra CMD antes de copiar data desde v0.8. Conserva respaldo.
+Tres imágenes de evolución compartidas; imágenes antiguas conservadas como alternativa. Perfil independiente. Rangos 1/5/10/20/30/50/75/100. Límite imagen 2 MB. Contacto opcional; copiar mensajes, no envío real. Explorer sigue disponible.
+
+NÉMESIS WEB 0.2 — uso local, Python 3.9+
+Nueva instalación: descomprime y ejecuta iniciar.bat.
+Actualización: cierra el servidor anterior (Ctrl+C), copia la carpeta data de la versión 0.1 a la nueva carpeta nemesis-web y ejecuta iniciar.bat. Conserva una copia de la carpeta original. La migración conserva registros y hábitos existentes, incluso si superan el nuevo límite. No borres data.
+Las instalaciones nuevas eligen 1–5 hábitos. Los espacios adicionales se desbloquean por nivel. Cada casilla alterna sin registrar, completado y no realizado. Los registros anteriores se pueden corregir individualmente. No hay selección masiva.
+Respaldo manual: con el servidor cerrado, copia data a otra ubicación. No hay sincronización en la nube todavía.
+
+V0.4: conserva SQLite. Cierra v0.2 y copia su carpeta data a esta versión antes de iniciar. En SETTINGS puedes ampliar el inicio de prueba al 2 de diciembre de 2026 (sin inventar registros). Recorrido guiado disponible en SETTINGS. Los objetivos simples, por cantidad y etapas usan progreso manual. No hay sincronización en nube.
+
+V0.4: tutorial contextual por página, selector visual, balance opcional, navegación mensual limitada y corrección del envío de formularios. Para actualizar, cerrar servidor anterior y copiar data a la nueva carpeta. Los tutoriales v0.4 se muestran una vez por página y pueden reabrirse. Las pruebas de API se hicieron con datos de ejemplo; no se incluye esa base.
+
+V0.5: bienvenida centrada, tutorial flotante, finalización independiente y contraste del día actual. Copia data de v0.4 con servidor cerrado. Los tutoriales se ofrecen nuevamente.
+
+V0.5.1: corrige variable accent no definida durante la inicialización.
+
+V0.6: accesos directos a retrato y emblema, evolución por niveles con imágenes locales, fecha de prueba seleccionable (solo ampliación). Copia data de v0.5.1 con el servidor cerrado. Las imágenes de evolución se cargan manualmente; no se generan automáticamente.
+
+V0.7 — Adaptive Evolution
+Promedio diario histórico (días con hábitos previstos; hoy solo si está completo), etapas 0–49.9%, 50–89.9%, 90–100%. Las imágenes antiguas se conservan; configura las tres nuevas etapas en SETTINGS. Logros previos se registran sin notificaciones masivas al iniciar; los nuevos se notifican una vez. Copia data con el servidor cerrado antes de migrar.
+
+v0.8 ALPHA — Product Identity
+Nombre de perfil, galería compacta, preferencias de celebraciones y sonido, pie de página e historial de cambios. Descarga de respaldo ZIP consistente mediante SQLite; recuperación manual con servidor cerrado. Restablecimiento destructivo con confirmación RESTABLECER. Sugerencias y reportes separados: todavía sin correo configurado, permiten copiar texto. Explorer sigue disponible para pruebas. Conserva una copia de data antes de migrar.

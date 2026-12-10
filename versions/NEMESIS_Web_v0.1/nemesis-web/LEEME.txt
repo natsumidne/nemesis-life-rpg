@@ -1,0 +1,9 @@
+NÉMESIS // LIFE RPG v0.1 — prototipo web local
+Requiere Python 3.9+ instalado en Windows. No requiere XAMPP, pip ni internet.
+1. Extrae toda la carpeta ZIP.
+2. Ejecuta iniciar.bat (o python server.py desde una terminal).
+3. Abre http://127.0.0.1:8765 si no se abre automáticamente.
+4. Mantén la terminal abierta. Ctrl+C detiene el servidor.
+Los datos se guardan en data/nemesis.sqlite3. Para respaldar, detén el servidor y copia esa carpeta.
+SETTINGS permite editar hábitos, XP, imágenes y color de acento.
+Limitaciones: todos los hábitos activos se consideran diarios; aún no hay calendario de descansos ni vigencia histórica de cambios de hábitos. Las metas se actualizan manualmente. No hay importación Excel. Los días futuros no cuentan. El historial conserva registros y XP originales, pero los porcentajes se recalculan con los hábitos activos actuales.

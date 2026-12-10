@@ -1,0 +1,5 @@
+NÉMESIS WEB 0.2 — uso local, Python 3.9+
+Nueva instalación: descomprime y ejecuta iniciar.bat.
+Actualización: cierra el servidor anterior (Ctrl+C), copia la carpeta data de la versión 0.1 a la nueva carpeta nemesis-web y ejecuta iniciar.bat. Conserva una copia de la carpeta original. La migración conserva registros y hábitos existentes, incluso si superan el nuevo límite. No borres data.
+Las instalaciones nuevas eligen 1–5 hábitos. Los espacios adicionales se desbloquean por nivel. Cada casilla alterna sin registrar, completado y no realizado. Los registros anteriores se pueden corregir individualmente. No hay selección masiva.
+Respaldo manual: con el servidor cerrado, copia data a otra ubicación. No hay sincronización en la nube todavía.
